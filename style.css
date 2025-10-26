@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: radial-gradient(circle at bottom, #0b0c2a 0%, #1b001f 100%);
+  height: 100vh;
+  text-align: center;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.screen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  padding: 0 15px;
+}
+
+.screen.active {
+  display: flex;
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  color: #e89dbb;
+  text-shadow: 0 0 20px #ffb6c1;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #f7d3e0;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #e89dbb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255,255,255,0.5);
+  transition: transform 0.2s ease, background 0.3s;
+  z-index: 3;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #d16a9e;
+}
+
+.yes { background-color: #ff85b3; }
+.no {
+  background-color: gray;
+  position: absolute;
+}
+
+.final-text {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  color: #ffbcd4;
+  text-shadow: 0 0 25px #ff80aa;
+}
+
+@keyframes floatHeart {
+  0% { transform: translateY(100vh) scale(0.8); opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+}

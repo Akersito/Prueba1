@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Yuritzy 💜❤️</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="background"></canvas>
+
+  <div id="intro" class="screen active">
+    <h1 class="title">Para Yuritzy 💜❤️</h1>
+    <p class="subtitle">Una historia desde el corazón...</p>
+    <button id="startBtn" class="btn">Comenzar</button>
+  </div>
+
+  <div id="story" class="screen">
+    <div id="textContainer"></div>
+    <div class="controls">
+      <button id="nextBtn" class="btn">Continuar</button>
+    </div>
+  </div>
+
+  <div id="question" class="screen">
+    <h2 class="pregunta">¿Puedo ser tu novio? 💞</h2>
+    <div class="controls">
+      <button id="yesBtn" class="btn yes">¡Sí!</button>
+      <button id="noBtn" class="btn no">No</button>
+    </div>
+  </div>
+
+  <div id="final" class="screen">
+    <h2 class="final-text">Te amo, Yuritzy 💗<br>Por siempre.</h2>
+  </div>
+
+  <audio id="music" src="music/amor.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
